@@ -1,0 +1,24 @@
+# .gitignore for Neovim config
+# Ignore swap, backup, undo, and session files
+*.swp
+*.bak
+*.tmp
+*.undo
+*.session
+
+# Ignore plugin-specific cache and compiled files
+plugged/
+lazy-lock.json
+node_modules/
+__pycache__/
+*.pyc
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore personal data
+*.env
